@@ -41,12 +41,12 @@ function csvToJSON(csv: string): any[] {
     const lines = csv.split('\n').filter(line => line.trim() !== '');
     if (lines.length === 0) return [];
     
-    const headers = lines[0].split(',').map(h => h.trim().replace(/^"|"$/g, ''));
+    const headers = lines[0]?.split(',').map(h => h.trim().replace(/^"|"$/g, '')) ?? [];
     const result = [];
     
     for (let i = 1; i < lines.length; i++) {
         const obj: any = {};
-        const currentline = lines[i].split(',').map(v => v.trim().replace(/^"|"$/g, ''));
+        const currentline = lines[i]?.split(',').map(v => v.trim().replace(/^"|"$/g, '')) ?? [];
         
         headers.forEach((header, index) => {
             obj[header] = currentline[index];
