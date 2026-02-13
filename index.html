@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON2CSV Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>JSON2CSV Converter</h1>
+        <p>Convert JSON data to CSV format and vice versa instantly in your browser.</p>
+
+        <section class="input-section">
+            <div class="header-group">
+                <label for="jsonInput"><h2>Input Data</h2></label>
+                <input type="file" id="fileInput" accept=".json,.csv">
+            </div>
+            <textarea id="jsonInput" placeholder="Paste JSON or CSV data here..."></textarea>        
+        </section>
+
+        <section class="button-section">
+            <button id="convertToCSVButton" class="btn-primary">↓ Convert to CSV ↓</button>
+            <button id="convertToJsonButton" class="btn-primary">↓ Convert to JSON ↓</button>
+        </section>
+
+        <section class="output-section">
+            <label for="outputArea"><h2>Output</h2></label>
+            <textarea id="outputArea" placeholder="Result will appear here..." readonly></textarea>
+            <div class="actions">
+                <button id="copyButton">Copy to Clipboard</button>
+                <button id="downloadButton">Download File</button>
+                <button id="clearButton" class="btn-danger">Clear All</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "json2cvs",
+  "version": "1.0.0",
+  "description": "A lightweight, web-based tool to convert JSON data to CSV format and vice versa.",
+  "main": "index.js",
+  "dependencies": {
+    "tsc": "^2.0.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oleandertengesdal/Json2CVS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Oleandertengesdal/Json2CVS/issues"
+  },
+  "homepage": "https://github.com/Oleandertengesdal/Json2CVS#readme"
+}
